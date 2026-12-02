@@ -140,9 +140,10 @@ func (l *List) FromDoc(document *doc.Document, opts *newsml.Options) error {
 	for _, meta := range document.Meta {
 		if meta.Type == "x-im/list" {
 			for key, value := range meta.Data {
-				if key == "description" {
+				switch key {
+				case "description":
 					l.Description = value
-				} else if key == "limit" {
+				case "limit":
 					limit, err := strconv.Atoi(value)
 					if err == nil {
 						if l.Items == nil {
@@ -152,6 +153,8 @@ func (l *List) FromDoc(document *doc.Document, opts *newsml.Options) error {
 					} else {
 						return fmt.Errorf("invalid limit in document: %s", value)
 					}
+				case "type":
+					l.Type = value
 				}
 			}
 		}
@@ -235,6 +238,7 @@ func (l *List) toDoc(document *doc.Document, opts *newsml.Options) error {
 		Data: map[string]string{
 			"description": l.Description,
 			"limit":       strconv.Itoa(l.Items.Limit),
+			"type":        l.Type,
 		},
 	}
 

@@ -42,7 +42,7 @@ func (ie *IDFElement) fromBlock(block doc.Block, opts *Options) error {
 		var innerXML strings.Builder
 		for _, para := range block.Content {
 			if listItem, ok := para.Data["text"]; ok {
-				innerXML.WriteString(fmt.Sprintf("<list-item>%s</list-item>", listItem))
+				fmt.Fprintf(&innerXML, "<list-item>%s</list-item>", listItem)
 			}
 		}
 		ie.Text = innerXML.String()

@@ -14,7 +14,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/Infomaker/etree"
+	"github.com/beevik/etree"
 	"github.com/google/go-cmp/cmp"
 	"github.com/navigacontentlab/docconverter"
 	"github.com/navigacontentlab/docconverter/internal"

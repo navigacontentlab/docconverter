@@ -9,7 +9,7 @@ import (
 
 	"github.com/navigacontentlab/docconverter/newsml"
 
-	"github.com/Infomaker/etree"
+	"github.com/beevik/etree"
 	"github.com/navigacontentlab/navigadoc"
 	"github.com/navigacontentlab/navigadoc/doc"
 )

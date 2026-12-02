@@ -11,7 +11,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/Infomaker/etree"
+	"github.com/beevik/etree"
 	"github.com/navigacontentlab/docconverter/internal"
 	"github.com/navigacontentlab/navigadoc/doc"
 )

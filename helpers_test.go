@@ -13,7 +13,7 @@ import (
 
 	"github.com/navigacontentlab/navigadoc/doc"
 
-	"github.com/Infomaker/etree"
+	"github.com/beevik/etree"
 	"github.com/navigacontentlab/docconverter"
 )
 

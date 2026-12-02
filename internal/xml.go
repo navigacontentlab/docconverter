@@ -5,7 +5,7 @@ import (
 	"encoding/xml"
 	"io"
 
-	"github.com/Infomaker/etree"
+	"github.com/beevik/etree"
 )
 
 func NewEtreeDoc() *etree.Document {
